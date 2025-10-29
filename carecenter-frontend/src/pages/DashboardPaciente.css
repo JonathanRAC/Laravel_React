@@ -1,0 +1,241 @@
+/* Fondo y layout */
+.dashboard-bg {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #e9f3ff 0%, #f7fbff 100%);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.main-icon {
+    font-size: 52px;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 800;
+    color: #163e72;
+}
+
+.dashboard-header p {
+    margin: 6px 0 0;
+    color: #4a5d77;
+}
+
+/* Mensajes */
+.alert-error {
+    background: #ffefef;
+    border: 1px solid #ffd0d0;
+    color: #7f1d1d;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.alert-warn {
+    background: #fff7e6;
+    border: 1px solid #ffe2b3;
+    color: #7a4b00;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+/* Cards */
+.dashboard-card {
+    background: #f9fcff;
+    border: 1px solid #e4eef9;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 18px;
+}
+
+.dashboard-card h2 {
+    margin: 0 0 12px;
+    color: #173c6a;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.plan-content p {
+    margin: 6px 0;
+    color: #2e3e55;
+}
+
+/* Tabla */
+.table-container {
+    overflow: auto;
+    border-radius: 10px;
+    border: 1px solid #e4eef9;
+    background: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+}
+
+thead th {
+    background: #f1f7ff;
+    color: #29486e;
+    text-align: left;
+    font-weight: 700;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e4eef9;
+}
+
+tbody td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0f4fa;
+    color: #33465f;
+}
+
+tbody tr:hover {
+    background: #f9fbff;
+}
+
+/* Lista de entregas */
+.deliveries-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 14px;
+    display: grid;
+    gap: 10px;
+}
+
+.delivery-item {
+    display: grid;
+    grid-template-columns: 140px 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    background: #fff;
+    border: 1px solid #e4eef9;
+    border-radius: 10px;
+}
+
+.delivery-date span {
+    font-weight: 700;
+    color: #163e72;
+}
+
+.delivery-desc {
+    color: #2e3e55;
+}
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: capitalize;
+    border: 1px solid transparent;
+}
+
+.badge-warn {
+    background: #fff8e6;
+    color: #8a5a00;
+    border-color: #ffe4a6;
+}
+
+.badge-ok {
+    background: #e9fbef;
+    color: #0e7a3e;
+    border-color: #bdf2cf;
+}
+
+.badge-info {
+    background: #eaf3ff;
+    color: #1f5fa8;
+    border-color: #cfe4ff;
+}
+
+.note-readonly {
+    font-size: 13px;
+    color: #5b6b85;
+    background: #f3f7ff;
+    border: 1px dashed #cfe0f4;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
+/* Botones */
+.form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.btn {
+    height: 40px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 10px;
+    background: #1e66cc;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.02s ease-in-out, box-shadow 0.15s ease;
+    box-shadow: 0 6px 14px rgba(30, 102, 204, 0.25);
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(30, 102, 204, 0.3);
+}
+
+.btn-secondary {
+    background: #7b8ba3;
+    box-shadow: 0 6px 14px rgba(123, 139, 163, 0.25);
+}
+
+/* Loader */
+.loading {
+    min-height: 60vh;
+    display: grid;
+    place-items: center;
+    color: #163e72;
+    font-weight: 700;
+}
+
+/* Responsivo */
+@media (max-width: 640px) {
+    .delivery-item {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        align-items: flex-start;
+    }
+
+    .dashboard-container {
+        padding: 18px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 28px;
+    }
+}

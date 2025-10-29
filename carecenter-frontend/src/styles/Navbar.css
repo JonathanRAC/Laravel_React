@@ -1,0 +1,140 @@
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* === LOGO === */
+/* === LOGO === */
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 180px;
+    /* 🔹 Aumentado de 45px a 70px */
+    height: 70px;
+    object-fit: contain;
+    /* Mantiene proporción sin deformar */
+    image-rendering: auto;
+    /* Se ve nítido */
+}
+
+.logo-text {
+    font-size: 1.8rem;
+    /* 🔹 Texto un poco más grande para equilibrio */
+    font-weight: 600;
+    color: #1f2937;
+    letter-spacing: 0.5px;
+}
+
+
+/* === LINKS === */
+.navbar-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+.navbar-links li a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-links li a:hover {
+    color: #2A7188;
+}
+
+.navbar-links .active a {
+    border-bottom: 2px solid #2A7188;
+    color: #2A7188;
+    padding-bottom: 3px;
+}
+
+/* === BOTÓN LOGIN === */
+.navbar-login .btn-login {
+    background-color: #2A7188;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.navbar-login .btn-login:hover {
+    background-color: #2A7188;
+}
+
+/* === RESPONSIVO === */
+@media (max-width: 768px) {
+    .navbar-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.logout {
+    margin: 0;
+}
+
+/* === Contenedor general === */
+.navbar-login {
+    display: flex;
+    align-items: center;
+    /* ✅ centra verticalmente el correo y botón */
+    gap: 12px;
+    /* espacio entre elementos */
+}
+
+/* === Contenedor del usuario logueado === */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.username {
+    font-weight: 500;
+    color: #1f2937;
+    font-size: 0.95rem;
+}
+
+/* === Botón de cerrar sesión === */
+.btn-login.logout {
+    background-color: #b40e08;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-login.logout:hover {
+    background-color: #2A7188;
+}

@@ -1,0 +1,83 @@
+/* Centrado absoluto del panel */
+.nutri-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* ocupa toda la altura */
+    background: #f9fafb;
+}
+
+/* Tarjeta central */
+.nutri-card {
+    width: 100%;
+    max-width: 500px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.nutri-card h2 {
+    color: #1d4ed8;
+    margin-bottom: 25px;
+}
+
+/* Formulario */
+.asignar-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.asignar-form label {
+    font-weight: 600;
+    color: #374151;
+}
+
+.asignar-form select,
+.asignar-form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 1rem;
+    width: 100%;
+    transition: border 0.3s;
+}
+
+.asignar-form select:focus,
+.asignar-form input:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+/* Botón */
+.asignar-form button {
+    margin-top: 15px;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.asignar-form button:hover {
+    background-color: #1e40af;
+}
+
+/* Mensaje de éxito o error */
+.msg {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #16a34a;
+}
+
+.msg:has(.error) {
+    color: #dc2626;
+}
